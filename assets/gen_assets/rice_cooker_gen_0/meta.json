@@ -1,0 +1,19 @@
+{
+  "id": "rice_cooker_gen_0",
+  "name": "电饭煲",
+  "subtitle": "TRELLIS.2 · 照片 → 台面场景",
+  "category": "rice_cooker",
+  "dims": [
+    0.3,
+    0.228,
+    0.145
+  ],
+  "mass": 0.05,
+  "tags": [
+    "24 个凸碰撞体",
+    "两种厨房布局验证"
+  ],
+  "file": "assets/gen_assets/rice_cooker_gen_0/model.glb",
+  "thumb": "assets/gen_assets/rice_cooker_gen_0/thumb.jpg",
+  "input": "assets/gen_assets/rice_cooker_gen_0/input.png"
+}

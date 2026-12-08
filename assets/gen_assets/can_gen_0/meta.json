@@ -1,0 +1,19 @@
+{
+  "id": "can_gen_0",
+  "name": "金属罐头",
+  "subtitle": "TRELLIS.2 · 照片 → 抓取验证",
+  "category": "can",
+  "dims": [
+    0.068,
+    0.069,
+    0.1
+  ],
+  "mass": 0.05,
+  "tags": [
+    "与 7 个原生罐头混采",
+    "抓取抬升 14.7cm"
+  ],
+  "file": "assets/gen_assets/can_gen_0/model.glb",
+  "thumb": "assets/gen_assets/can_gen_0/thumb.jpg",
+  "input": "assets/gen_assets/can_gen_0/input.jpg"
+}

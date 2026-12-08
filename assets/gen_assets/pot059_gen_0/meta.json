@@ -1,0 +1,20 @@
+{
+  "id": "pot059_gen_0",
+  "name": "生成锅 Pot059",
+  "subtitle": "TRELLIS.2 · 白底单图 → 双臂把手搬运",
+  "category": "carry_pot",
+  "dims": [
+    0.324,
+    0.264,
+    0.129
+  ],
+  "mass": 0.4,
+  "tags": [
+    "已进入双臂搬运任务",
+    "4/4 可行 episode 成功"
+  ],
+  "file": "assets/gen_assets/pot059_gen_0/model.glb",
+  "thumb": "assets/gen_assets/pot059_gen_0/thumb.jpg",
+  "input": "assets/gen_assets/pot059_gen_0/input.png",
+  "task_episode": "carry_genpot_v1_L11_S03_ep000"
+}
